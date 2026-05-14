@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+
+    <!-- Assembly metadata -->
+    <AssemblyTitle>MessengerApp</AssemblyTitle>
+    <AssemblyDescription>Two-window WinForms chat app demonstrating the Observer pattern with events and delegates.</AssemblyDescription>
+    <Company>MALI GIBB Informatik HF</Company>
+    <Product>MessengerApp</Product>
+    <Copyright>Copyright (c) 2026 MALI GIBB Informatik HF</Copyright>
+    <Version>1.0.0</Version>
+
+    <!-- Emit XML documentation alongside the assembly -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>CS1591</NoWarn>
+  </PropertyGroup>
+
+</Project>
